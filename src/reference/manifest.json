@@ -1,0 +1,207 @@
+{
+  "match": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "zones": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "search": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "found": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "setup": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "active": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "processing": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "reviewQuick": {
+    "width": 275,
+    "height": 544,
+    "source": "SocialSense AI_ Meta Glasses Conversation Pipeline(1).png"
+  },
+  "daily": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Challenge Journey(2).png"
+  },
+  "group": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Challenge Journey(2).png"
+  },
+  "complete": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Challenge Journey(2).png"
+  },
+  "growth": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Challenge Journey(2).png"
+  },
+  "review": {
+    "width": 458,
+    "height": 992,
+    "source": "SocialSense AI Community Challenge(2).png"
+  },
+  "community": {
+    "width": 458,
+    "height": 992,
+    "source": "SocialSense AI Community Challenge(2).png"
+  },
+  "social": {
+    "width": 458,
+    "height": 992,
+    "source": "SocialSense AI Community Challenge(2).png"
+  },
+  "reviewAlt": {
+    "width": 444,
+    "height": 1005,
+    "source": "SocialSense AI Conversation Review(2).png"
+  },
+  "transcript": {
+    "width": 444,
+    "height": 1005,
+    "source": "SocialSense AI Conversation Review(2).png"
+  },
+  "replay": {
+    "width": 444,
+    "height": 1005,
+    "source": "SocialSense AI Conversation Review(2).png"
+  },
+  "profile": {
+    "width": 460,
+    "height": 997,
+    "source": "SocialSense AI Goal Journey(2).png"
+  },
+  "goals": {
+    "width": 460,
+    "height": 997,
+    "source": "SocialSense AI Goal Journey(2).png"
+  },
+  "settings": {
+    "width": 460,
+    "height": 997,
+    "source": "SocialSense AI Goal Journey(2).png"
+  },
+  "dailyAlt": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Growth Journey Dashboard(2).png"
+  },
+  "joined": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Growth Journey Dashboard(2).png"
+  },
+  "completeAlt": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Growth Journey Dashboard(2).png"
+  },
+  "growthAlt": {
+    "width": 375,
+    "height": 830,
+    "source": "SocialSense AI Growth Journey Dashboard(2).png"
+  },
+  "modes": {
+    "width": 375,
+    "height": 824,
+    "source": "SocialSense AI Modes & Preferences(2).png"
+  },
+  "professional": {
+    "width": 375,
+    "height": 824,
+    "source": "SocialSense AI Modes & Preferences(2).png"
+  },
+  "preferences": {
+    "width": 375,
+    "height": 824,
+    "source": "SocialSense AI Modes & Preferences(2).png"
+  },
+  "privacy": {
+    "width": 375,
+    "height": 824,
+    "source": "SocialSense AI Modes & Preferences(2).png"
+  },
+  "login": {
+    "width": 375,
+    "height": 800,
+    "source": "SocialSense AI Onboarding Journey(2).png"
+  },
+  "create": {
+    "width": 375,
+    "height": 800,
+    "source": "SocialSense AI Onboarding Journey(2).png"
+  },
+  "onboardingGoals": {
+    "width": 375,
+    "height": 800,
+    "source": "SocialSense AI Onboarding Journey(2).png"
+  },
+  "welcome": {
+    "width": 375,
+    "height": 800,
+    "source": "SocialSense AI Onboarding Journey(2).png"
+  },
+  "home": {
+    "width": 638,
+    "height": 1545,
+    "source": "SocialSense AI_ Build Social Confidence(1).png"
+  },
+  "devices": {
+    "width": 375,
+    "height": 826,
+    "source": "SocialSense AI_ Devices & Safety(1).png"
+  },
+  "glasses": {
+    "width": 375,
+    "height": 826,
+    "source": "SocialSense AI_ Devices & Safety(1).png"
+  },
+  "watch": {
+    "width": 375,
+    "height": 826,
+    "source": "SocialSense AI_ Devices & Safety(1).png"
+  },
+  "sos": {
+    "width": 375,
+    "height": 826,
+    "source": "SocialSense AI_ Devices & Safety(1).png"
+  },
+  "coach": {
+    "width": 471,
+    "height": 994,
+    "source": "AI Coach Conversation Flow(1).png"
+  },
+  "chat": {
+    "width": 471,
+    "height": 994,
+    "source": "AI Coach Conversation Flow(1).png"
+  },
+  "practice": {
+    "width": 471,
+    "height": 994,
+    "source": "AI Coach Conversation Flow(1).png"
+  }
+}
