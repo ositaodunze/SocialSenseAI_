@@ -1,3 +1,4 @@
+import DemoApp from './DemoApp.jsx'
 import { startRecording, stopRecording } from './lib/recording.js'
 import { analyzeSentiment } from './lib/sentiment.js'
 import { supabase } from './lib/supabase.js'
@@ -65,6 +66,6 @@ function Root() {
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Root />
+    {new URLSearchParams(window.location.search).has('demo') ? <DemoApp onExit={() => { window.location.href = window.location.pathname }} /> : <Root />}
   </StrictMode>,
 )
