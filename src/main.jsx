@@ -33,6 +33,8 @@ function Root() {
     return () => subscription.unsubscribe()
   }, [])
 
+
+
   if (loading) return null
 
   if (!session || !onboarded) return (

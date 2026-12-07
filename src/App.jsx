@@ -609,6 +609,7 @@ function ReviewScreen() {
   const audioRef = useRef(null)
 
   useEffect(() => {
+  
     const fetchLatest = async () => {
       const { data: { session } } = await supabase.auth.getSession()
       if (!session) return
